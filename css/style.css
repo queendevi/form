@@ -1,0 +1,62 @@
+body{
+    background-image: linear-gradient(to right , #2193b0, #6dd5ed);
+    background-attachment: fixed;
+    margin: 0;
+    font-family:'poppins', sans-serif;
+
+}
+#form{
+    width: 400px;
+    margin: 20vh auto 0 auto;
+    background-color: whitesmoke;
+    border-radius: 5px;
+    padding: 30px
+}
+h1{
+    text-align: center;
+    color: #2193b0;
+}
+#form button{
+    background-color: #2193b0;
+    color: white;
+    border: 1px solid #2193b0;
+    padding: 10px;
+    margin: 20px 0px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+
+}
+
+
+.input-class{
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+
+}
+.input-class input{
+    padding: 7px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid lightskyblue;
+    font-size: 15px;
+   
+
+}
+
+.input-class input :focus{
+    outline: 0;
+}
+.input-class .error{
+   color: red;
+   font-size: 15px;
+   margin-top: 3px;
+
+}
+.input-class.success input{
+    color: #0cc477;
+}
+.input-class.error input{
+    color: red;
+}
